@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head><script>window.__gaEnv={VITE_SUPABASE_URL:"",VITE_SUPABASE_PROXY_URL:"",VITE_SUPABASE_ANON_KEY:""};try{var p=JSON.parse(localStorage.getItem("ga.v4.prefs")||"{}");p.lang="en";p.sound=false;localStorage.setItem("ga.v4.prefs",JSON.stringify(p));}catch(e){}</script>
+  <link rel="modulepreload" crossorigin href="./assets/barcolor-DI6Dstjd.js">
+  <script type="module" crossorigin src="./assets/ld4-ASer_qzo.js"></script>
+  <script type="module" async crossorigin src="./assets/early-9mC3EgJM.js"></script>
+  <script>(function(){var e=false;try{var h=location.hash.slice(1),p=JSON.parse(localStorage.getItem('ga.v4.prefs')||'{}').lang,l=navigator.languages||[navigator.language];e=h==='en'||(h!=='ru'&&(p==='en'||(p!=='ru'&&l.length>0&&!l.some(function(x){return /^(ru|be|uk|kk)([-_]|$)/i.test(String(x))}))))}catch(_){}var s=e?'_en':'';[['pult/pult_off'+s+'.webp','image','high',0],['pult2/pult'+s+'.glb','fetch','low',1]].forEach(function(f){var n=document.createElement('link');n.rel='preload';n.href='/'+f[0];n.as=f[1];n.setAttribute('fetchpriority',f[2]);if(f[3])n.crossOrigin='anonymous';document.head.appendChild(n)})})()</script>
+
+<meta charset="utf-8">
+<base href="/">
+<title>PICKT — Make your call</title>
+<meta name="description" content="Call the winners of The Game Awards 2026 before the jury. Six categories, one signed card, no sign-up.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pickt">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Pickt · predictions for The Game Awards 2026">
+<meta property="og:description" content="Call the winners of The Game Awards 2026 before the jury. Six categories, one signed card, no sign-up.">
+<meta property="og:image" content="/covers/gta6.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pickt · predictions for The Game Awards 2026">
+<meta name="twitter:description" content="Call the winners of The Game Awards 2026 before the jury. Six categories, one signed card, no sign-up.">
+<meta name="twitter:image" content="/covers/gta6.webp">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<meta name="theme-color" content="#050506">
+<link rel="icon" type="image/svg+xml" href="./logo/verdiqt-q.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="./logo/verdiqt-q-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./logo/verdiqt-q-180-bg.png">
+<!-- Превью ссылки. Картинки public/og собирает scripts/og/build.mjs; картинка главной экспортирована из Figma (scripts/og/README.md, п. 4b); для /en и страниц-вызовов /s/<титул> свои теги ставит scripts/og/pages.mjs. -->
+<!-- Шрифты лежат у нас (public/fonts, пересборка: node scripts/fonts.mjs): без обращения к Google и без круга «CSS → файл».
+     Холсты карт ждут эти четыре файла до первого экрана (assets.ts, fonts()), поэтому они в preload; Tektur (08.11 вместо Unbounded) это число загрузки и заголовок пульта в паре по умолчанию; остальные подмножества
+     (latin-ext, cyrillic-ext, Cormorant для RPG) браузер возьмёт сам по unicode-range. -->
+<link rel="preload" href="./fonts/roboto-flex-v30-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./fonts/roboto-flex-v30-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./fonts/shantell-sans-v13-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./fonts/shantell-sans-v13-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./fonts/tektur-v6-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./fonts/tektur-v6-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./fonts/onest-v11-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./fonts/fonts.css">
+<!-- Экран загрузки старта (30.10, loader4.ts): чёрный с первого кадра, свой вход раньше основного кода.
+     Тёмная подложка старта (24.10): тёмный фон с первой отрисовки, ещё до стилей и скриптов игры, иначе мелькал белый экран.
+     Те же условия, что в main4.ts: старт «Пульт», подложка не светлая, черновик пустой. Загрузка только у того, кто старт ещё не видел (startgate.ts, 08.11). -->
+<script>try{var p=JSON.parse(localStorage.getItem('ga.v4.prefs')||'{}'),d=JSON.parse(localStorage.getItem('ga.v4.draft')||'{}');if(p.startTone&&p.startTone!=='light'&&(p.start||'pult')==='pult'&&!Object.keys(d.picks||{}).length&&!Object.keys(d.skipped||{}).length)document.documentElement.classList.add('st-dark');var s=localStorage.getItem('ga.v4.ld4')==='1'||localStorage.getItem('ga.v4.prefs')!=null;if(p.loader!=='off'&&!/ld=off/.test(location.hash)&&(!navigator.webdriver||/ld=on/.test(location.hash))&&(!s||/ld=on/.test(location.hash))&&(p.start||'pult')==='pult'&&!Object.keys(d.picks||{}).length&&!Object.keys(d.skipped||{}).length)document.documentElement.classList.add('ld4')}catch(e){}</script>
+<style>
+html.st-dark, html.st-dark body, html.ld4, html.ld4 body { background: #050506; }
+/* Полосы Safari (р18, п. 1, barcolor.ts): загрузка и старт держат свой цвет, новые iOS берут его с фона страницы; тройной класс сильнее html.studio[data-skin] с его #060606 !important. */
+html.bar-hold.bar-hold.bar-hold, html.bar-hold body { background-color: var(--bar) !important; }
+/* Заглушка без WebGL и для старых браузеров: показывается инлайн-скриптом ниже до загрузки основного кода. */
+#nogl { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 16px; background: #EAE9ED; font-family: 'Roboto Flex', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; }
+#nogl[hidden] { display: none; }
+#nogl div { width: min(420px, 100%); display: grid; gap: 10px; padding: 20px 18px 18px; border-radius: 6px; background: #fff; color: #14131A; box-shadow: 0 0 0 2px #14131A, 5px 5px 0 #FF5A1F; }
+#nogl h1 { margin: 0; font-size: 22px; font-weight: 900; line-height: 1.05; text-transform: uppercase; }
+#nogl p { margin: 0; font-size: 15px; font-weight: 600; line-height: 1.4; color: #3A3940; }
+#nogl p[lang=en] { color: #6B6A72; font-size: 14px; }
+#nogl code { display: block; margin-top: 4px; padding: 10px 12px; border-radius: 6px; background: #F1F0F4; font: 600 13px/1.3 ui-monospace, Menlo, Consolas, monospace; word-break: break-all; -webkit-user-select: all; user-select: all; }
+</style>
+  <script type="module" crossorigin src="./assets/v4-BSWmkccp.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="./assets/startmetrics-BgLAF0Hz.js">
+  <link rel="modulepreload" crossorigin href="./assets/barcolor-DI6Dstjd.js">
+  <link rel="modulepreload" crossorigin href="./assets/three-DYB4RHDb.js">
+  <script>(function(){var h="./assets/v4-C1KtgidQ.css";document.write(document.documentElement.classList.contains('ld4')?'<link rel="preload" as="style" crossorigin fetchpriority="high" href="'+h+'"><link id="v4css" rel="stylesheet" crossorigin media="print" onload="this.media=\'all\'" href="'+h+'">':'<link rel="stylesheet" crossorigin href="'+h+'">')})()</script>
+  
+  <link rel="modulepreload" href="./assets/startpult-BXQeKI3G.js" crossorigin>
+  <link rel="modulepreload" href="./assets/barcolor-DI6Dstjd.js" crossorigin>
+  <link rel="modulepreload" href="./assets/modulepreload-polyfill-B5Qt9EMX.js" crossorigin>
+  <link rel="modulepreload" href="./assets/startmetrics-BgLAF0Hz.js" crossorigin>
+  <link rel="modulepreload" href="./assets/pult3d-C1-UcVKj.js" crossorigin>
+  <link rel="modulepreload" href="./assets/RectAreaLightUniformsLib-97CHpyWs.js" crossorigin>
+  <link rel="preload" as="fetch" href="./pult/pult.json" crossorigin>
+  <link rel="preload" as="fetch" href="./pult2/pult3d.json" crossorigin>
+  <link rel="preload" as="fetch" href="./draco/draco_wasm_wrapper.js" crossorigin fetchpriority="low">
+  <link rel="preload" as="fetch" href="./draco/draco_decoder.wasm" crossorigin fetchpriority="low">
+<link rel="stylesheet" href="/custom.css"></head>
+<body>
+<div id="app"></div>
+<div id="nogl" hidden role="alert">
+  <div>
+    <h1>Этот браузер не тянет 3D</h1>
+    <p>Колода рисуется через WebGL, а здесь он выключен или браузер устарел. Чаще всего так бывает во встроенном браузере Telegram или LinkedIn: открой ссылку в Chrome или Safari.</p>
+    <p lang="en">The deck needs WebGL, and it is off here or the browser is too old. This usually happens in the Telegram or LinkedIn in-app browser: open the link in Chrome or Safari.</p>
+    <code id="nogl-url"></code>
+  </div>
+</div>
+<noscript><div id="nogl"><div><h1>Нужен JavaScript</h1><p>Игра не запускается без JavaScript. Включи его или открой ссылку в Chrome или Safari.</p><p lang="en">The game needs JavaScript. Turn it on or open the link in Chrome or Safari.</p></div></div></noscript>
+<script>
+// До загрузки основного кода (около 300 КБ): есть ли WebGL и понимает ли браузер современный синтаксис.
+// Нет: сразу честная заглушка вместо пустой страницы. Основной код потом покажет свой экран сбоя поверх.
+(function () {
+  var ok = false;
+  try {
+    var c = document.createElement('canvas');
+    var g = c.getContext('webgl2') || c.getContext('webgl');
+    if (g) { ok = true; var x = g.getExtension('WEBGL_lose_context'); if (x) x.loseContext(); }
+  } catch (e) {}
+  if (ok) { try { new Function('class A { static #p = 1; static {} } let a = null; a ??= 1; return [1].at(-1)'); } catch (e) { ok = false; } }
+  if (ok) return;
+  var el = document.getElementById('nogl');
+  el.hidden = false;
+  document.getElementById('nogl-url').textContent = location.href;
+})();
+</script>
+<!-- Замеры старта (startmetrics.ts): событие open уходит сразу, раньше загрузчика и основного кода -->
+
+
+
+<script nomodule>document.getElementById('nogl').hidden = false; document.getElementById('nogl-url').textContent = location.href;</script>
+<script type="module" src="/custom.js"></script></body>
+</html>
