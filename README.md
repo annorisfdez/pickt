@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://annoris.github.io/pickt/">
-    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Live%20Demo-%E2%86%92%20annoris.github.io%2Fpickt-7C3AED?style=for-the-badge&labelColor=0D0B14" alt="Launch PICKT" />
+  <a href="https://annorisfdez.github.io/pickt/">
+    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Live%20Demo-%E2%86%92%20annorisfdez.github.io%2Fpickt-7C3AED?style=for-the-badge&labelColor=0D0B14" alt="Launch PICKT" />
   </a>
 </p>
 
@@ -23,7 +23,7 @@
 ## Live Motion Preview
 
 <p align="center">
-  <a href="https://annoris.github.io/pickt/">
+  <a href="https://annorisfdez.github.io/pickt/">
     <img src="pickt-demo.gif" alt="PICKT animated walkthrough preview" width="100%" />
   </a>
 </p>
@@ -70,7 +70,7 @@
 ## Run Locally
 
 ```bash
-git clone https://github.com/annoris/pickt.git
+git clone https://github.com/annorisfdez/pickt.git
 cd pickt
 node server.mjs
 ```
@@ -78,5 +78,5 @@ node server.mjs
 ---
 
 <p align="center">
-  <strong>PICKT</strong> · <a href="https://github.com/annoris/pickt">GitHub Repository</a> · <a href="https://annoris.github.io/pickt/">Live Demo</a>
+  <strong>PICKT</strong> · <a href="https://github.com/annorisfdez/pickt">GitHub Repository</a> · <a href="https://annorisfdez.github.io/pickt/">Live Demo</a>
 </p>
